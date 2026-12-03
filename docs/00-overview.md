@@ -23,7 +23,7 @@ Confirmado por package.json, astro.config.mjs, src/content.config.ts y src/pages
 |---|---|---|
 | Arquitectura | Aceptable | Flujo simple; script de migración concentra decisiones |
 | Mantenibilidad | Aceptable | Rutas legibles; detalles repetidos y orden manual |
-| Tests | Débil | No se encontró suite ni script test |
+| Tests | Débil | npm run check (heurístico sobre dist/) y npm run test:unit (20 pruebas node:test de directorio y fechas); sin E2E ni pruebas de interacción |
 | Seguridad | Débil | HTML editorial con set:html; receptor no conocido |
 | Observabilidad | Débil | Consola CLI y auditoría estática; sin telemetría |
 | Documentación | Aceptable | Fuentes previas extensas; mapa actual agregado |

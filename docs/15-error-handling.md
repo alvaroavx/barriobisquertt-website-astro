@@ -9,7 +9,7 @@
 | Esquema | Astro/Zod rechaza JSON incompatible en build | No valida calidad semántica ni sanitización HTML |
 | Fechas | isoDate() devuelve null para inválidas | La vista puede omitir fecha sin diagnóstico editorial |
 | Medio | imageSrc() devuelve null si no hay ruta/external; VideoEmbed requiere URL YouTube reconocida | Medio ausente se omite |
-| Browser | SiteScripts evita envío si canal deshabilitado | POST habilitado es nativo: error/éxito del proveedor no se maneja |
+| Browser | SiteScripts evita envío si canal deshabilitado; con canal habilitado usa fetch y muestra éxito/error según HTTP y `success` de FormSubmit | Sin JS el POST es nativo y la respuesta queda en el proveedor |
 | Ruta inexistente | Host estático responde según configuración | No hay página 404 propia ni handler global |
 
 No hay excepciones HTTP del lado servidor, retry, timeout, transacción ni compensación propios. Errores del navegador/terceros carecen de telemetría versionada.

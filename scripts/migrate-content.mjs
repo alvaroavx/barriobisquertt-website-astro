@@ -181,8 +181,14 @@ function toPosix(filePath) {
   return filePath.split(path.sep).join('/');
 }
 
+// ':' es valido en el mirror pero no en Windows ni en volumenes SMB/macOS, donde
+// se reescribe como U+F03A y desalinea public/ con asset-map.json. Se publica con '-'.
+function publicRelForMirrorRel(relativePath) {
+  return relativePath.replace(/[:\uF03A]/g, '-');
+}
+
 function publicPathForMirrorRel(relativePath) {
-  return `/assets/barrio-bisquertt/mirror/${relativePath}`;
+  return `/assets/barrio-bisquertt/mirror/${publicRelForMirrorRel(relativePath)}`;
 }
 
 function normalizeFileKey(value) {
@@ -311,7 +317,7 @@ async function main() {
       byBasename.get(normalized).push(asset.relative);
     }
 
-    const target = path.join(publicMirrorRoot, asset.relative);
+    const target = path.join(publicMirrorRoot, publicRelForMirrorRel(asset.relative));
     await ensureDir(path.dirname(target));
     await fs.copyFile(asset.fullPath, target);
   }

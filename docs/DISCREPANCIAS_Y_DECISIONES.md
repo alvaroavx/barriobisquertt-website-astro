@@ -98,6 +98,7 @@ Aplicados en código; los marcados **pendiente de aprobación** contradicen o ad
 | A10 | Accesibilidad: un h1 por página, skip-link, `aria-current`, lightbox como `<dialog>`, etiqueta visible en el correo del pie, contraste de `--color-muted` (#999 → #655f63) y botón del pie, anuncios de pestaña nueva, `prefers-reduced-motion` | Ajuste técnico permitido por D14 y política de correcciones | Aplicado |
 | A11 | Teléfonos del directorio divididos por `/` o `|` en enlaces `tel:` normalizados (`phoneLinks`) | Texto visible igual; solo cambia el href | Aplicado |
 | A13 | Canal de contacto habilitado con FormSubmit hacia barriobisquerttrengo@gmail.com (.env.production) con mensajes de estado en español | Resuelve D15 y "Definir destino del formulario"; pendiente activación en FormSubmit y alias | Aplicado por solicitud 2026-10-21 |
+| A14 | Iconos `icon:llamada.svg` e `icon:locación.svg` del mirror se publican como `icon-llamada.svg` e `icon-locación.svg` (`publicRelForMirrorRel` en scripts/migrate-content.mjs reemplaza `:` y U+F03A por `-`) | `:` no es portable (Windows/SMB/macOS lo reescribían como U+F03A, commit 484c7ae) y desalineaba public/ con `publicPath` de asset-map.json; ninguna página los referencia; `id`, `original` y `mirrorPath` conservan el nombre fuente | Aplicado 2026-12-03 |
 | A12 | Categoría en detalles enlaza a `/categories/<slug>` solo cuando el valor coincide con un slug publicado | Sin cambio de datos | Aplicado |
 
 ## Registro de descarte potencial
@@ -148,25 +149,31 @@ verifica en navegador (medicion de estilos calculados) antes de replicarla.
 - Diferencia detectada: la version local mostraba un formulario deshabilitado
   con leyenda "El canal de contacto aun no esta habilitado", mientras el sitio
   publicado envia correos reales.
-- Replicado desde el sitio publicado:
-  - `src/data/navigation.ts`: endpoint `formsubmit.co` del buzon
-    `barriobisquerttrengo@gmail.com` (direccion ya publica en el HTML del sitio),
-    endpoint AJAX, asunto, y mensajes de envio, exito y error. Sobreescribibles
-    con `PUBLIC_CONTACT_FORM_ENDPOINT` y `PUBLIC_CONTACT_FORM_AJAX_ENDPOINT`.
+- Estado vigente tras el merge `21c0e12` (se conserva la variante de A13; la
+  rama local que fijaba el buzon por defecto en codigo y leia
+  `PUBLIC_CONTACT_FORM_AJAX_ENDPOINT` quedo descartada):
+  - `src/data/navigation.ts`: `formConfig.endpoint` sale solo de
+    `PUBLIC_CONTACT_FORM_ENDPOINT` (sin valor por defecto); `ajaxEndpoint` se
+    deriva de el insertando `/ajax/` cuando el destino es `formsubmit.co`. Asunto
+    y mensajes de deshabilitado, envio, exito y error viven en el mismo objeto.
+  - `.env.production` define el endpoint del buzon
+    `barriobisquerttrengo@gmail.com`, por lo que solo `astro build` lo usa;
+    `npm run dev` no lo carga y el pie muestra el canal deshabilitado.
   - `src/components/Footer.astro`: campos ocultos `_subject` y `_template`,
     honeypot `_honey`, etiqueta visible "Correo electrónico", placeholder
-    `nombre@ejemplo.cl` y parrafo de estado `role="status"`.
+    `nombre@ejemplo.cl` y parrafo de estado `role="status"`; sin endpoint el
+    input y el boton quedan `disabled` y el estado muestra `disabledMessage`.
   - `src/components/SiteScripts.astro`: envio por `fetch` con `FormData` y
     `Accept: application/json`, estados "Enviando…", exito y error, reset del
     formulario solo en exito.
   - `src/styles/layout.css`: `.footer-form label`, `.footer-form__honey` y color
     de boton `var(--color-text)` para igualar el contraste publicado.
-- Verificacion: el HTML del formulario es identico al publicado y los estilos
-  calculados no presentan diferencias; las rutas de exito, error HTTP y payload
+- Verificacion historica (rama local, previa al merge): el HTML del formulario
+  coincidia con el publicado; las rutas de exito, error HTTP y payload
   `success: false` se probaron con `fetch` interceptado, sin enviar correos.
-- Pendiente de decision: el formulario local apunta al buzon real, por lo que una
-  prueba manual en desarrollo envia un correo verdadero. Si se prefiere aislar
-  desarrollo, definir los `PUBLIC_CONTACT_FORM_*` en un `.env` local.
+- Nota: `npm run preview` sirve el build de produccion, asi que un envio manual
+  desde ahi llega al buzon real. Para aislar pruebas, construir con
+  `PUBLIC_CONTACT_FORM_ENDPOINT` apuntando a otro destino.
 
 ### Etiquetas de navegacion, credito del pie y foco visible
 

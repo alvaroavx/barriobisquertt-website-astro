@@ -16,7 +16,7 @@ Requiere Node >= 22.12.0 (fijado en .nvmrc y `engines` de package.json). Según 
 - npm run check (build + chequeo estático de dist/)
 - npm run preview
 
-npm run migrate:content regenera contenido y activos desde data/; ejecútelo solo tras revisar el contrato y compare el diff. No se requiere base de datos. npm run check (alias npm test) valida dist/ con scripts/check-site.mjs; no hay suite unitaria/E2E ni despliegue versionado.
+npm run migrate:content regenera contenido y activos desde data/; ejecútelo solo tras revisar el contrato y compare el diff. No se requiere base de datos. npm run check (alias npm test) valida dist/ con scripts/check-site.mjs; npm run test:unit ejecuta las pruebas node:test de tests/ (directorio y fechas); no hay E2E ni despliegue versionado.
 
 ## Documentación
 

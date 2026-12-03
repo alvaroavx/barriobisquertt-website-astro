@@ -58,7 +58,7 @@ Implementada la direccion `01-filtro-integrado.html` en el sitio Astro.
 | Tarjeta con pill de rubro y direccion | `src/components/DirectoryCard.astro`, reutiliza las clases `.content-card*` existentes; el rubro sale de `src/data/directory-rubros.ts` |
 | Filtrado, resaltado y estado vacio | Script del cliente en `src/pages/directorio/index.astro`, apoyado en `matchesText` y `highlightParts` de `src/lib/directory.ts` |
 | Estilos | Bloque `Directorio: buscador y filtro alfabetico` al final de `src/styles/layout.css`, solo tokens de `src/styles/tokens.css` |
-| Pruebas | `tests/directory.test.ts` con `node:test`; script `npm test` |
+| Pruebas | `tests/directory.test.ts` y `tests/directory-rubros.test.ts` con `node:test`; script `npm run test:unit` (tras el merge `21c0e12`, `npm test` es alias de `npm run check`) |
 
 ### Comportamiento implementado
 
@@ -108,7 +108,7 @@ Decisiones asociadas:
 
 ### Verificacion ejecutada
 
-- `npm test`: 16 pruebas en verde (orden, normalizacion, letra, busqueda incluido el rubro, combinacion, letras disponibles, resaltado y cobertura de rubros).
+- `npm run test:unit` (entonces `npm test`): 16 pruebas en verde (orden, normalizacion, letra, busqueda incluido el rubro, combinacion, letras disponibles, resaltado y cobertura de rubros).
 - `npm run build`: 61 paginas generadas sin errores.
 - `dist/directorio/index.html`: 20 fichas, 20 enlaces de detalle, 20 pills de rubro, 20 direcciones, 28 botones de letra (Todas + 27) con 14 deshabilitados, sin `<mark>` en el HTML servido.
 - Prueba de interaccion sobre el rubro: `pizzería` deja 3 fichas (La Mazza, Mi Piace, Restoba), `cervecería` deja 1 (La República), `cafeteria` deja 6; las 20 pills visibles y 0 badges de letra.

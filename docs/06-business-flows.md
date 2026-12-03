@@ -12,4 +12,4 @@ Actor: visitante. Abre índice generado con getCollection(); sigue entry.data.ro
 Actor: visitante. Abre /categories/[slug]. Noticias/historias se filtran por category === slug; eventos por coincidencia textual de location. Riesgo de relación vacía si divergen cadenas. Sin efectos persistentes.
 
 ## Contactar
-Actor: visitante. Sin PUBLIC_CONTACT_FORM_ENDPOINT, pie deshabilita canal. Con variable, browser hace POST nativo con email requerido. No hay handler, pantalla de éxito ni política de errores propia. Privacidad, antispam y error externo: no determinados. Ver diagrams/main-flows.md.
+Actor: visitante. Sin PUBLIC_CONTACT_FORM_ENDPOINT, pie deshabilita canal. Con variable (definida en .env.production), SiteScripts envía el email por fetch a la variante /ajax/ de FormSubmit y muestra en el pie los estados enviando/éxito/error (sin JS, POST HTML nativo). Antispam: honeypot `_honey`. Privacidad y retención: no determinadas. Ver diagrams/main-flows.md.

@@ -26,8 +26,8 @@ sequenceDiagram
  Browser->>Host: GET /directorio/slug
  Host-->>Browser: HTML
  opt Contacto configurado
-  Browser->>Receptor: POST email
-  Receptor-->>Browser: respuesta no gestionada
+  Browser->>Receptor: POST email (fetch /ajax/)
+  Receptor-->>Browser: JSON success → estado en el pie
  end
 ```
 

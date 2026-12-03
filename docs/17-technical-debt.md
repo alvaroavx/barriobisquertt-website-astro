@@ -5,7 +5,7 @@
 | ID | Área | Problema y evidencia | Impacto | Esfuerzo | Prioridad |
 |---|---|---|---|---|---|
 | TD-001 | Seguridad/contenido | bodyHtml/descriptionHtml llegan a set:html; demoteBodyHeadings solo reemplaza h1 (vistas de detalle, site.ts) | Alto | M | P1 |
-| TD-002 | Pruebas | Existe npm run check (chequeo estático de dist/), pero menú, lightbox, migración y contacto siguen sin pruebas (scripts/check-site.mjs, SiteScripts.astro) | Medio | M | P1 |
+| TD-002 | Pruebas | Existe npm run check (chequeo estático de dist/) y npm run test:unit (directorio y fechas), pero menú, lightbox, migración y contacto siguen sin pruebas (scripts/check-site.mjs, SiteScripts.astro) | Medio | M | P1 |
 | TD-003 | Publicación | RESUELTO 2026-10: /auditoria eliminada; check-site.mjs impide su regreso | — | — | — |
 | TD-004 | Migración | Script único concentra parser, selección editorial, resolución/copia y escritura (migrate-content.mjs) | Medio | L | P2 |
 | TD-005 | Consistencia | Migración escribe múltiples archivos sin staging atómico ni rollback | Medio | M | P2 |
