@@ -147,7 +147,7 @@
     "type": "font",
     "original": "69172c950e54b69c53ea0394/69172d1ee0a7b9f8fade4442_AcidGrotesk-Regular.otf",
     "mirrorPath": "data/descarga-barrio-bisquertt/barrio-bisquertt-mirror/69172c950e54b69c53ea0394/69172d1ee0a7b9f8fade4442_AcidGrotesk-Regular.otf",
-    "publicPath": "/assets/barrio-bisquertt/mirror/69172c950e54b69c53ea0394/69172d1ee0a7b9f8fade4442_AcidGrotesk-Regular.otf",
+    "publicPath": "/fonts/AcidGrotesk-Regular.otf",
     "status": "resolved",
     "usedBy": []
   },
@@ -763,7 +763,7 @@
     "type": "video",
     "original": "69172c950e54b69c53ea0394%2F694f23253919421d0f393239_video2_mp4.mp4",
     "mirrorPath": "data/descarga-barrio-bisquertt/barrio-bisquertt-mirror/69172c950e54b69c53ea0394%2F694f23253919421d0f393239_video2_mp4.mp4",
-    "publicPath": "/assets/barrio-bisquertt/mirror/69172c950e54b69c53ea0394%2F694f23253919421d0f393239_video2_mp4.mp4",
+    "publicPath": "/assets/barrio-bisquertt/mirror/69172c950e54b69c53ea0394/694f23253919421d0f393239_video2_mp4.mp4",
     "status": "resolved",
     "usedBy": [
       "/",
@@ -776,7 +776,7 @@
     "type": "video",
     "original": "69172c950e54b69c53ea0394%2F694f23253919421d0f393239_video2_webm.webm",
     "mirrorPath": "data/descarga-barrio-bisquertt/barrio-bisquertt-mirror/69172c950e54b69c53ea0394%2F694f23253919421d0f393239_video2_webm.webm",
-    "publicPath": "/assets/barrio-bisquertt/mirror/69172c950e54b69c53ea0394%2F694f23253919421d0f393239_video2_webm.webm",
+    "publicPath": "/assets/barrio-bisquertt/mirror/69172c950e54b69c53ea0394/694f23253919421d0f393239_video2_webm.webm",
     "status": "resolved",
     "usedBy": [
       "/",

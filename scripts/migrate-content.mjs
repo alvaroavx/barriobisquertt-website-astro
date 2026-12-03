@@ -181,14 +181,27 @@ function toPosix(filePath) {
   return filePath.split(path.sep).join('/');
 }
 
-// ':' es valido en el mirror pero no en Windows ni en volumenes SMB/macOS, donde
-// se reescribe como U+F03A y desalinea public/ con asset-map.json. Se publica con '-'.
+// Nombre publicado de un archivo del mirror:
+// - '%2F' es un '/' que Webflow dejo codificado en el nombre; servido literal da 404
+//   en produccion, asi que se publica dentro de la carpeta (commit e1d33f1).
+// - ':' es valido en el mirror pero no en Windows ni en volumenes SMB/macOS, donde
+//   se reescribe como U+F03A y desalinea public/ con asset-map.json. Se publica con '-'.
 function publicRelForMirrorRel(relativePath) {
-  return relativePath.replace(/[:\uF03A]/g, '-');
+  return relativePath.replace(/%2F/gi, '/').replace(/[:\uF03A]/g, '-');
 }
 
+// Activos del mirror reemplazados por una version mantenida fuera de public/assets/.
+// No se copian (evita reintroducir el archivo obsoleto) y asset-map apunta al reemplazo.
+const replacedMirrorAssets = new Map([
+  // Commits e1d33f1 y 8c65e66: nueva version de la fuente en public/fonts/.
+  ['69172c950e54b69c53ea0394/69172d1ee0a7b9f8fade4442_AcidGrotesk-Regular.otf', '/fonts/AcidGrotesk-Regular.otf'],
+]);
+
 function publicPathForMirrorRel(relativePath) {
-  return `/assets/barrio-bisquertt/mirror/${publicRelForMirrorRel(relativePath)}`;
+  return (
+    replacedMirrorAssets.get(relativePath) ??
+    `/assets/barrio-bisquertt/mirror/${publicRelForMirrorRel(relativePath)}`
+  );
 }
 
 function normalizeFileKey(value) {
@@ -317,6 +330,13 @@ async function main() {
       byBasename.get(normalized).push(asset.relative);
     }
 
+    if (replacedMirrorAssets.has(asset.relative)) {
+      const replacement = path.join(root, 'public', replacedMirrorAssets.get(asset.relative));
+      if (!(await exists(replacement))) {
+        throw new Error(`Falta el reemplazo ${replacement} de ${asset.relative}`);
+      }
+      continue;
+    }
     const target = path.join(publicMirrorRoot, publicRelForMirrorRel(asset.relative));
     await ensureDir(path.dirname(target));
     await fs.copyFile(asset.fullPath, target);
