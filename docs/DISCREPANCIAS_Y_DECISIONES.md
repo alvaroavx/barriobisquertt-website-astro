@@ -228,3 +228,5 @@ Se incorporaron tres comunicados Word y las 90 fotografías de las carpetas Día
 Las rutas nuevas son /noticias/dia-del-patrimonio-2026, /noticias/feria-de-artes-y-oficios-invierno-2026 y /noticias/seminario-turismo-con-sentido-2026. La feria de junio es la segunda edición. Su convocatoria se identifica como archivo y se conserva el texto original en el cuerpo. La fecha pública corresponde a la incorporación editorial. Se excluyeron los videos, la planilla de inscripciones y las piezas promocionales del seminario.
 
 La crónica del seminario incorpora el PDF original y las láminas 2 y 3 de Carrusel, que detallan ambas partes del taller. Se omitieron la invitación a inscribirse y la llamada a compartir en redes por corresponder a la convocatoria original.
+
+La revisión fotográfica posterior conserva 9 fotos en Patrimonio, 10 en la Feria y 7 en el Seminario, incluida cada portada. La selección alterna vistas generales, protagonistas y detalles de las actividades. Se retiraron del sitio las 64 versiones WebP descartadas. Los originales permanecen en la carpeta de entrega.

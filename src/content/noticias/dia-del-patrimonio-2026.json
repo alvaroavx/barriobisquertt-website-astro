@@ -25,46 +25,16 @@
   "link": null,
   "video": null,
   "mainImage": {
-    "original": "Bisquertt 1.jpg",
-    "resolved": "public/assets/noticias/dia-del-patrimonio-2026/01.webp",
-    "publicPath": "/assets/noticias/dia-del-patrimonio-2026/01.webp",
+    "original": "bisquertt 14.jpeg",
+    "resolved": "public/assets/noticias/dia-del-patrimonio-2026/11.webp",
+    "publicPath": "/assets/noticias/dia-del-patrimonio-2026/11.webp",
     "status": "resolved"
   },
   "gallery": [
     {
-      "original": "Casa Quinta 3.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/02.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/02.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "Casa Quinta 5.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/03.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/03.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "Casa quinta 1.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/04.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/04.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "Casa quinta 2.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/05.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/05.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "Casa quinta 4.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/06.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/06.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "Casa quinta 6.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/07.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/07.webp",
+      "original": "bisquertt 6.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/16.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/16.webp",
       "status": "resolved"
     },
     {
@@ -74,69 +44,39 @@
       "status": "resolved"
     },
     {
-      "original": "bisquertt 12.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/09.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/09.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 13.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/10.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/10.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 14.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/11.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/11.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 2.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/12.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/12.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 3.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/13.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/13.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 4.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/14.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/14.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 5.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/15.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/15.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 6.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/16.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/16.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "bisquertt 7.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/17.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/17.webp",
-      "status": "resolved"
-    },
-    {
       "original": "bisquertt 8.jpeg",
       "resolved": "public/assets/noticias/dia-del-patrimonio-2026/18.webp",
       "publicPath": "/assets/noticias/dia-del-patrimonio-2026/18.webp",
       "status": "resolved"
     },
     {
-      "original": "bisquertt 9.jpeg",
-      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/19.webp",
-      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/19.webp",
+      "original": "Casa Quinta 3.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/02.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/02.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa quinta 2.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/05.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/05.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa quinta 6.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/07.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/07.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Bisquertt 1.jpg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/01.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/01.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 4.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/14.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/14.webp",
       "status": "resolved"
     }
   ]

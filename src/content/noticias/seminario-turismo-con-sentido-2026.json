@@ -25,52 +25,16 @@
   "link": null,
   "video": null,
   "mainImage": {
-    "original": "WhatsApp Image 2026-08-19 at 11.12.20 PM.jpeg",
-    "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/01.webp",
-    "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/01.webp",
+    "original": "WhatsApp Image 2026-08-19 at 11.12.24 PM.jpeg",
+    "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/03.webp",
+    "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/03.webp",
     "status": "resolved"
   },
   "gallery": [
     {
-      "original": "WhatsApp Image 2026-08-19 at 11.12.21 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/02.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/02.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-08-19 at 11.12.24 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/03.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/03.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-08-19 at 11.12.26 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/04.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/04.webp",
-      "status": "resolved"
-    },
-    {
       "original": "WhatsApp Image 2026-08-19 at 3.45.42 PM.jpeg",
       "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/05.webp",
       "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/05.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-08-19 at 3.45.43 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/06.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/06.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-08-19 at 3.45.44 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/07.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/07.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-08-19 at 3.45.45 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/08.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/08.webp",
       "status": "resolved"
     },
     {
@@ -80,15 +44,27 @@
       "status": "resolved"
     },
     {
-      "original": "WhatsApp Image 2026-08-19 at 4.05.00 PM.jpeg",
-      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/10.webp",
-      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/10.webp",
+      "original": "WhatsApp Image 2026-08-19 at 3.45.44 PM.jpeg",
+      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/07.webp",
+      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/07.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "WhatsApp Image 2026-08-19 at 3.45.43 PM.jpeg",
+      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/06.webp",
+      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/06.webp",
       "status": "resolved"
     },
     {
       "original": "WhatsApp Image 2026-08-19 at 4.34.17 PM.jpeg",
       "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/11.webp",
       "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/11.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "WhatsApp Image 2026-08-19 at 11.12.21 PM.jpeg",
+      "resolved": "public/assets/noticias/seminario-turismo-con-sentido-2026/02.webp",
+      "publicPath": "/assets/noticias/seminario-turismo-con-sentido-2026/02.webp",
       "status": "resolved"
     }
   ]

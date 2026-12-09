@@ -25,52 +25,16 @@
   "link": null,
   "video": null,
   "mainImage": {
-    "original": "WhatsApp Image 2026-06-23 at 8.02.47 PM.jpeg",
-    "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/01.webp",
-    "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/01.webp",
+    "original": "WhatsApp Image 2026-06-23 at 8.10.05 PM (1).jpeg",
+    "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/58.webp",
+    "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/58.webp",
     "status": "resolved"
   },
   "gallery": [
     {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.48 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/02.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/02.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.48 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/03.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/03.webp",
-      "status": "resolved"
-    },
-    {
       "original": "WhatsApp Image 2026-06-23 at 8.02.48 PM (3).jpeg",
       "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/04.webp",
       "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/04.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.48 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/05.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/05.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.49 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/06.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/06.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.49 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/07.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/07.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.49 PM (3).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/08.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/08.webp",
       "status": "resolved"
     },
     {
@@ -80,63 +44,9 @@
       "status": "resolved"
     },
     {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.50 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/10.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/10.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.02.50 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/11.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/11.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.20 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/12.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/12.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.20 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/13.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/13.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.21 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/14.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/14.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.22 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/15.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/15.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.22 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/16.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/16.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.22 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/17.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/17.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.23 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/18.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/18.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.23 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/19.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/19.webp",
+      "original": "WhatsApp Image 2026-06-23 at 8.03.35 PM.jpeg",
+      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/23.webp",
+      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/23.webp",
       "status": "resolved"
     },
     {
@@ -146,177 +56,9 @@
       "status": "resolved"
     },
     {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.23 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/21.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/21.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.24 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/22.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/22.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.03.35 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/23.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/23.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.55 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/24.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/24.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.55 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/25.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/25.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.56 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/26.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/26.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.56 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/27.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/27.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.56 PM (3).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/28.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/28.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.56 PM (4).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/29.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/29.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.56 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/30.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/30.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.57 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/31.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/31.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.57 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/32.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/32.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.57 PM (3).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/33.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/33.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.57 PM (4).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/34.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/34.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.57 PM (5).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/35.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/35.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.57 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/36.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/36.webp",
-      "status": "resolved"
-    },
-    {
       "original": "WhatsApp Image 2026-06-23 at 8.09.58 PM (1).jpeg",
       "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/37.webp",
       "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/37.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.58 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/38.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/38.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.58 PM (3).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/39.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/39.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.58 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/40.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/40.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.59 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/41.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/41.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.59 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/42.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/42.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.09.59 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/43.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/43.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.00 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/44.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/44.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.00 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/45.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/45.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.00 PM (3).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/46.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/46.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.00 PM (4).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/47.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/47.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.00 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/48.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/48.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.03 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/49.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/49.webp",
       "status": "resolved"
     },
     {
@@ -326,63 +68,21 @@
       "status": "resolved"
     },
     {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.03 PM (3).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/51.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/51.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.03 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/52.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/52.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.04 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/53.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/53.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.04 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/54.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/54.webp",
-      "status": "resolved"
-    },
-    {
       "original": "WhatsApp Image 2026-06-23 at 8.10.04 PM (3).jpeg",
       "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/55.webp",
       "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/55.webp",
       "status": "resolved"
     },
     {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.04 PM (4).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/56.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/56.webp",
+      "original": "WhatsApp Image 2026-06-23 at 8.02.48 PM (2).jpeg",
+      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/03.webp",
+      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/03.webp",
       "status": "resolved"
     },
     {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.04 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/57.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/57.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.05 PM (1).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/58.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/58.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.05 PM (2).jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/59.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/59.webp",
-      "status": "resolved"
-    },
-    {
-      "original": "WhatsApp Image 2026-06-23 at 8.10.05 PM.jpeg",
-      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/60.webp",
-      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/60.webp",
+      "original": "WhatsApp Image 2026-06-23 at 8.02.50 PM (1).jpeg",
+      "resolved": "public/assets/noticias/feria-de-artes-y-oficios-invierno-2026/10.webp",
+      "publicPath": "/assets/noticias/feria-de-artes-y-oficios-invierno-2026/10.webp",
       "status": "resolved"
     }
   ]
