@@ -226,3 +226,5 @@ anuncia que abre en una pestaña nueva.
 Se incorporaron tres comunicados Word y las 90 fotografías de las carpetas Día del Patrimonio, Feria de Artes y Oficios y Seminario Turismo. Las entradas editoriales se mantienen directamente en src/content/noticias y las fotografías optimizadas en public/assets/noticias. Cada imagen conserva en el JSON su nombre de archivo de origen.
 
 Las rutas nuevas son /noticias/dia-del-patrimonio-2026, /noticias/feria-de-artes-y-oficios-invierno-2026 y /noticias/seminario-turismo-con-sentido-2026. La feria de junio es la segunda edición. Su convocatoria se identifica como archivo y se conserva el texto original en el cuerpo. La fecha pública corresponde a la incorporación editorial. Se excluyeron los videos, la planilla de inscripciones y las piezas promocionales del seminario.
+
+La crónica del seminario incorpora el PDF original y las láminas 2 y 3 de Carrusel, que detallan ambas partes del taller. Se omitieron la invitación a inscribirse y la llamada a compartir en redes por corresponder a la convocatoria original.
