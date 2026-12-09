@@ -1,0 +1,143 @@
+{
+  "id": "dia-del-patrimonio-2026",
+  "slug": "dia-del-patrimonio-2026",
+  "collectionId": null,
+  "itemId": null,
+  "archived": false,
+  "draft": false,
+  "createdOn": null,
+  "updatedOn": null,
+  "publishedOn": "2026-12-09T12:00:00-03:00",
+  "route": "/noticias/dia-del-patrimonio-2026",
+  "source": {
+    "csv": null,
+    "html": null
+  },
+  "canonicalGroup": null,
+  "validationStatus": "valid",
+  "validationNotes": [],
+  "title": "Barrio Bisquertt celebró con éxito el Día del Patrimonio rescatando la memoria, los oficios tradicionales y la gastronomía de Rengo",
+  "description": "Cientos de vecinos y visitantes participaron de la jornada “Patrimonio Vivo y Oficios del Ayer”, iniciativa que transformó al Barrio Bisquertt en un espacio de encuentro intergeneracional en torno a la historia, la identidad local y la memoria comunitaria.",
+  "bodyHtml": "<p>Una masiva participación tuvo la celebración del Día de los Patrimonios realizada en el Barrio Bisquertt de Rengo, donde familias completas recorrieron sus calles para reencontrarse con las historias, personajes y tradiciones que forman parte de la identidad de uno de los sectores más emblemáticos de la comuna.</p><p>La actividad, denominada “Patrimonio Vivo y Oficios del Ayer en el Barrio Bisquertt”, ofreció una programación abierta durante el sábado 30 a la comunidad que incluyó recorridos patrimoniales, muestras de antiguos oficios, intervenciones comunitarias y presentaciones artísticas, generando un espacio de encuentro entre generaciones y poniendo en valor la memoria viva del territorio.</p><p>Uno de los momentos más destacados de la jornada fue la recreación de antiguos personajes y oficios tradicionales, iniciativa desarrollada junto a integrantes de la Academia Pasarela Golden, quienes caracterizaron a repartidores de diarios, lecheras, panaderas, profesoras, costureras y otros personajes que formaron parte de la vida cotidiana del barrio durante gran parte del siglo XX. La propuesta despertó el interés de niños, jóvenes y adultos mayores, quienes compartieron recuerdos y experiencias vinculadas a estas labores.</p><p>La presidenta del Barrio Bisquertt, Carolina Saldaña Muñoz, valoró la alta participación y el entusiasmo de la comunidad durante la jornada. “Estamos muy contentos porque ha sido una hermosa jornada acá en la avenida Bisquertt, justo frente a Misiones de Rengo, con personajes que han estado caracterizados e interactuando con el público. Ha sido muy divertido poder compartir con la fosforera, la panadera o la costurera en una intervención dinámico y muy viva, coronado además con la música nos acompañó junto al Trío El Rosal”.</p><p>Entre los asistentes estuvo Eulogio Lorenzoni, agricultor y vecino de Rengo, quien destacó el valor emocional de la actividad. “Ya vivo muchos años en Rengo y ahora estoy disfrutando una fiesta encantadora que se hace en esta calle tan famosa que es Bisquertt. Muy lindo todo. Ya me fotografié con todas las niñas y sus oficios antiguos que me llegan al corazón. Me agrada mucho y ojalá lo sigan potenciando porque hay que aprovechar la belleza de esta calle y de su gente”.</p><h2>PATRIMONIO VIVO</h2><p>La música también tuvo un lugar especial durante la celebración gracias a la presentación del Trío El Rosal, agrupación que acompañó la jornada con un repertorio de música tradicional chilena, aportando un ambiente festivo y familiar.</p><p>Tania Gómez, integrante de la agrupación, destacó la importancia de participar en actividades que rescatan las tradiciones locales. “Estamos muy contentas por la invitación que nos hizo Barrio Bisquertt, porque la música y el folclore son absolutamente parte del patrimonio de Chile. Poder compartir nuestro trabajo en una actividad como esta nos llena de alegría”.</p><p>La celebración también contó con la participación activa de restaurantes, cafés y comercios del sector, que se sumaron a la jornada ofreciendo promociones y descuentos especiales para vecinos y visitantes. La iniciativa permitió fortalecer la actividad económica local y reafirmar la identidad del Barrio Bisquertt como uno de los polos gastronómicos más reconocidos de la región, donde patrimonio, cultura y emprendimiento conviven de manera armónica.</p><p>Los organizadores destacaron la alta convocatoria y el compromiso de la comunidad con esta celebración, señalando que este tipo de instancias contribuyen a mantener viva la memoria colectiva y a proyectar el patrimonio como una herramienta de cohesión social, desarrollo cultural y dinamización económica local.</p><p>La actividad se enmarcó en la celebración nacional del Día del Patrimonio, iniciativa que cada año invita a la ciudadanía a descubrir, valorar y proteger los diversos patrimonios que conforman la identidad cultural de Chile.</p>",
+  "category": null,
+  "authors": null,
+  "instagram": null,
+  "link": null,
+  "video": null,
+  "mainImage": {
+    "original": "Bisquertt 1.jpg",
+    "resolved": "public/assets/noticias/dia-del-patrimonio-2026/01.webp",
+    "publicPath": "/assets/noticias/dia-del-patrimonio-2026/01.webp",
+    "status": "resolved"
+  },
+  "gallery": [
+    {
+      "original": "Casa Quinta 3.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/02.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/02.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa Quinta 5.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/03.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/03.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa quinta 1.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/04.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/04.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa quinta 2.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/05.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/05.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa quinta 4.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/06.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/06.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "Casa quinta 6.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/07.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/07.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 10.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/08.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/08.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 12.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/09.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/09.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 13.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/10.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/10.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 14.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/11.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/11.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 2.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/12.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/12.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 3.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/13.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/13.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 4.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/14.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/14.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 5.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/15.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/15.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 6.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/16.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/16.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 7.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/17.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/17.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 8.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/18.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/18.webp",
+      "status": "resolved"
+    },
+    {
+      "original": "bisquertt 9.jpeg",
+      "resolved": "public/assets/noticias/dia-del-patrimonio-2026/19.webp",
+      "publicPath": "/assets/noticias/dia-del-patrimonio-2026/19.webp",
+      "status": "resolved"
+    }
+  ]
+}

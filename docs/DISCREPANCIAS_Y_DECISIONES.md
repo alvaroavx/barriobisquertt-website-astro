@@ -220,3 +220,9 @@ verifica en navegador (medicion de estilos calculados) antes de replicarla.
 Detectadas al comparar y no replicadas por no haber sido solicitadas: hero de
 portada y el `aria-label` del enlace de Instagram, que en el sitio publicado
 anuncia que abre en una pestaña nueva.
+
+## Entrega editorial de Carolina del 9 de diciembre de 2026
+
+Se incorporaron tres comunicados Word y las 90 fotografías de las carpetas Día del Patrimonio, Feria de Artes y Oficios y Seminario Turismo. Las entradas editoriales se mantienen directamente en src/content/noticias y las fotografías optimizadas en public/assets/noticias. Cada imagen conserva en el JSON su nombre de archivo de origen.
+
+Las rutas nuevas son /noticias/dia-del-patrimonio-2026, /noticias/feria-de-artes-y-oficios-invierno-2026 y /noticias/seminario-turismo-con-sentido-2026. La feria de junio es la segunda edición. Su convocatoria se identifica como archivo y se conserva el texto original en el cuerpo. La fecha pública corresponde a la incorporación editorial. Se excluyeron los videos, la planilla de inscripciones y las piezas promocionales del seminario.
