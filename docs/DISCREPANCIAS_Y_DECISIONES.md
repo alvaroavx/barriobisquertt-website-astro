@@ -230,3 +230,5 @@ Las rutas nuevas son /noticias/dia-del-patrimonio-2026, /noticias/feria-de-artes
 La crónica del seminario incorpora el PDF original y las láminas 2 y 3 de Carrusel, que detallan ambas partes del taller. Se omitieron la invitación a inscribirse y la llamada a compartir en redes por corresponder a la convocatoria original.
 
 La revisión fotográfica posterior conserva 9 fotos en Patrimonio, 10 en la Feria y 7 en el Seminario, incluida cada portada. La selección alterna vistas generales, protagonistas y detalles de las actividades. Se retiraron del sitio las 64 versiones WebP descartadas. Los originales permanecen en la carpeta de entrega.
+
+Para la entrega posterior al informe de octubre se incorporó al build la optimización de JPEG y PNG sobre dist/. Se conservan las rutas públicas, las fotografías originales y los WebP ya preparados. La primera medición redujo 370 de 438 archivos revisados y ahorró 75.564.993 bytes.
