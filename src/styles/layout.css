@@ -156,7 +156,17 @@
   background: var(--color-page-alt);
 }
 
+.content-card--news {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+}
+
+.content-card--news .content-card__meta {
+  flex-wrap: wrap;
+}
+
 .content-card--news .content-card__media {
+  width: 100%;
   aspect-ratio: 3 / 4;
 }
 

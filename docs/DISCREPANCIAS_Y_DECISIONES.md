@@ -232,3 +232,7 @@ La crónica del seminario incorpora el PDF original y las láminas 2 y 3 de Carr
 La revisión fotográfica posterior conserva 9 fotos en Patrimonio, 10 en la Feria y 7 en el Seminario, incluida cada portada. La selección alterna vistas generales, protagonistas y detalles de las actividades. Se retiraron del sitio las 64 versiones WebP descartadas. Los originales permanecen en la carpeta de entrega.
 
 Para la entrega posterior al informe de octubre se incorporó al build la optimización de JPEG y PNG sobre dist/. Se conservan las rutas públicas, las fotografías originales y los WebP ya preparados. La primera medición redujo 370 de 438 archivos revisados y ahorró 75.564.993 bytes.
+
+## Orden de noticias (2026-12-11)
+
+El listado, las categorías y «Últimas noticias» de la portada ordenan por fecha de publicación descendente. Las fechas iguales conservan el orden editorial previo y las entradas sin fecha válida quedan al final. La portada conserva su noticia destacada.

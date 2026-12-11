@@ -3,9 +3,9 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContentCard from '../components/ContentCard.astro';
 import MapEmbed from '../components/MapEmbed.astro';
-import { assets, orders, site, sortBySlugOrder } from '../lib/site';
+import { assets, orders, site, sortNewsByDate, sortBySlugOrder } from '../lib/site';
 
-const noticias = sortBySlugOrder(await getCollection('noticias'), orders.noticias);
+const noticias = sortNewsByDate(await getCollection('noticias'));
 const eventos = sortBySlugOrder(await getCollection('eventos'), orders.eventos);
 const patrimonio = sortBySlugOrder(await getCollection('patrimonio'), orders.patrimonio);
 

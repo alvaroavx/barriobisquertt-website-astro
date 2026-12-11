@@ -102,6 +102,13 @@ export function sortBySlugOrder<T extends { data: { slug: string } }>(items: T[]
   });
 }
 
+export function sortNewsByDate<T extends { data: { slug: string; publishedOn: string | null } }>(items: T[]) {
+  // El orden editorial desempata noticias publicadas en el mismo instante.
+  return sortBySlugOrder(items, orders.noticias).sort((a, b) =>
+    (isoDate(b.data.publishedOn) ?? '').localeCompare(isoDate(a.data.publishedOn) ?? '')
+  );
+}
+
 export function imageSrc(asset: { publicPath: string | null; original: string; status: string } | null) {
   if (!asset) return null;
   return asset.publicPath || (asset.status === 'external' ? asset.original : null);

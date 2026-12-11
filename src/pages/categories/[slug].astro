@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContentCard from '../../components/ContentCard.astro';
-import { imageSrc, orders, sortBySlugOrder } from '../../lib/site';
+import { imageSrc, orders, sortNewsByDate, sortBySlugOrder } from '../../lib/site';
 
 export async function getStaticPaths() {
   const entries = await getCollection('categorias');
@@ -16,9 +16,8 @@ const [noticias, historias, eventos] = await Promise.all([
   getCollection('historias'),
   getCollection('eventos'),
 ]);
-const newsItems = sortBySlugOrder(
+const newsItems = sortNewsByDate(
   noticias.filter((item) => item.data.category === data.slug),
-  orders.noticias,
 );
 const storyItems = sortBySlugOrder(
   historias.filter((item) => item.data.category === data.slug),
