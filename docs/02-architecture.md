@@ -1,3 +1,5 @@
+> Documento anterior a la modernización. Para versión, contenido, contacto, seguridad y pruebas consultar [la guía vigente](ESTANDAR.md).
+
 # Arquitectura implementada
 
 Última revisión documental: 2026-09-16. Estado: reconstruido desde repositorio. Confianza: alta.

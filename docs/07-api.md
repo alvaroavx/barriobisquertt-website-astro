@@ -1,3 +1,5 @@
+> Antecedente histórico. Para editar, probar o publicar seguir [la guía vigente](ESTANDAR.md).
+
 # Interfaces HTTP
 
 Última revisión documental: 2026-10-21. Estado: reconstruido desde repositorio.

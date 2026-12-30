@@ -1409,3 +1409,8 @@
     transition: none;
   }
 }
+@media(max-width:991px) {
+  [data-site-header]:not(.menu-ready) {position:static;flex-wrap:wrap;height:auto}
+  [data-site-header]:not(.menu-ready) .menu-toggle {display:none}
+  [data-site-header]:not(.menu-ready) .site-nav {display:flex;position:static;flex-wrap:wrap}
+}

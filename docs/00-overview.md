@@ -1,3 +1,5 @@
+> Antecedente histórico. Para editar, probar o publicar seguir [la guía vigente](ESTANDAR.md).
+
 # Resumen ejecutivo
 
 Última revisión documental: 2026-09-16. Estado: reconstruido desde repositorio. Confianza: alta para implementación local.

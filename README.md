@@ -1,22 +1,16 @@
 # Barrio Bisquertt
 
+[AVX Astro Standard 1.0 · arquitectura, pruebas y publicación](docs/ESTANDAR.md) es la guía vigente.
+
 Sitio público estático de Barrio Bisquertt, construido con Astro 7. Publica directorio de comercios, historias, noticias, eventos, patrimonio y categorías para visitantes, vecinos y organizaciones. Las páginas se generan desde JSON validado en src/content.config.ts; no hay backend propio, base de datos, cuentas ni API de aplicación.
 
 ## Arquitectura breve
 
-data/ contiene el mirror Webflow, CSV y evidencia visual originales. scripts/migrate-content.mjs transforma esas fuentes a src/content/, src/data/generated/ y public/assets/. src/pages/ compone páginas con componentes Astro y src/lib/site.ts fija identidad, medios y orden editorial. La migración escribe archivos y no forma parte del runtime público. El formulario del pie envía el email del visitante a FormSubmit, que lo reenvía a barriobisquerttrengo@gmail.com (PUBLIC_CONTACT_FORM_ENDPOINT en .env.production); sin esa variable, como en `npm run dev`, queda deshabilitado.
+Barrio Bisquertt. Editar JSON de las seis colecciones en src/content y medios en public/assets. Usar un id único, slug, ruta, fechas y campos que exige src/content.config.ts. Los metadatos source, draft y archived registran importación y son opcionales. Toda entrada se publica. Guardar borradores fuera de las colecciones. Revisar HTML mediante src/lib/editorial.ts y el resultado renderizado. scripts/history contiene texto histórico inerte. No regenerar desde data. El contacto corto solicita devolución por correo, sin suscripción. Descartar el endpoint histórico FormSubmit al configurar el despliegue. npm run verify incluye el chequeo de dist, node:test y filtros reales.
 
 ## Inicio rápido
 
-Requiere Node >= 22.12.0 (fijado en .nvmrc y `engines` de package.json). Según package.json y lockfile:
-
-- npm ci
-- npm run dev
-- npm run build
-- npm run check (build + chequeo estático de dist/)
-- npm run preview
-
-npm run migrate:content regenera contenido y activos desde data/; ejecútelo solo tras revisar el contrato y compare el diff. No se requiere base de datos. npm run check (alias npm test) valida dist/ con scripts/check-site.mjs; npm run test:unit ejecuta las pruebas node:test de tests/ (directorio y fechas); no hay E2E ni despliegue versionado.
+Usar Node 24.22.1, npm ci, npm run dev y npm run verify. Revisar dist con npm run preview.
 
 ## Documentación
 

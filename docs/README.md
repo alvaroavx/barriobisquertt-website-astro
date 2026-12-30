@@ -1,3 +1,5 @@
+> Documento anterior a la modernización. Para versión, contenido, contacto, seguridad y pruebas consultar [la guía vigente](ESTANDAR.md).
+
 # Documentación IA First — Barrio Bisquertt
 
 Última revisión documental: 2026-09-16. Estado: reconstruido desde repositorio. El código ejecutable prevalece sobre este mapa.

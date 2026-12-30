@@ -1,3 +1,5 @@
+> Documento anterior a la modernización. Para versión, contenido, contacto, seguridad y pruebas consultar [la guía vigente](ESTANDAR.md).
+
 # Seguridad: revisión estática
 
 Última revisión documental: 2026-10-21. Estado: auditoría estática, no prueba de penetración.

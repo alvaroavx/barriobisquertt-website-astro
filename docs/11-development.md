@@ -1,3 +1,5 @@
+> Antecedente histórico. Para editar, probar o publicar seguir [la guía vigente](ESTANDAR.md).
+
 # Desarrollo local
 
 Última revisión documental: 2026-10-21. Estado: comandos inferidos de package.json; la verificación ejecutada consta en 12-testing.md.

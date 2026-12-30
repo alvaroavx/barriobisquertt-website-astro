@@ -13,14 +13,14 @@ interface Props {
 }
 
 const { items, title } = Astro.props;
-const resolved = items.map((item) => ({ item, src: imageSrc(item) })).filter((entry) => entry.src);
+const resolved = items.map((item) => ({ src: imageSrc(item) })).filter((entry) => entry.src);
 ---
 
 {resolved.length > 0 && (
   <section class="gallery-section" data-gallery aria-label={`Galeria de ${title}`}>
     <h2>Galería</h2>
     <div class="gallery-grid">
-      {resolved.map(({ item, src }, index) => (
+      {resolved.map(({ src }, index) => (
         <button
           class="gallery-item"
           type="button"

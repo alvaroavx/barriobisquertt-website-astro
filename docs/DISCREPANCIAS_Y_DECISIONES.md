@@ -236,3 +236,7 @@ Para la entrega posterior al informe de octubre se incorporó al build la optimi
 ## Orden de noticias (2026-12-11)
 
 El listado, las categorías y «Últimas noticias» de la portada ordenan por fecha de publicación descendente. Las fechas iguales conservan el orden editorial previo y las entradas sin fecha válida quedan al final. La portada conserva su noticia destacada.
+
+## Cierre de importación · 30 diciembre 2026
+
+Barrio Bisquertt. Editar JSON de las seis colecciones en src/content y medios en public/assets. Usar un id único, slug, ruta, fechas y campos que exige src/content.config.ts. Los metadatos source, draft y archived registran importación y son opcionales. Toda entrada se publica. Guardar borradores fuera de las colecciones. Revisar HTML mediante src/lib/editorial.ts y el resultado renderizado. scripts/history contiene texto histórico inerte. No regenerar desde data. El contacto corto solicita devolución por correo, sin suscripción. Descartar el endpoint histórico FormSubmit al configurar el despliegue. npm run verify incluye el chequeo de dist, node:test y filtros reales. Se conserva luces-en-avenida-bisquertt en detalle y sitemap.

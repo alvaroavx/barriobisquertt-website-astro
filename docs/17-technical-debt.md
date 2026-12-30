@@ -1,3 +1,5 @@
+> Antecedente histórico. Para editar, probar o publicar seguir [la guía vigente](ESTANDAR.md).
+
 # Registro de deuda técnica
 
 Última revisión documental: 2026-10-21. Estado: auditoría estática. P0 inmediato, P1 importante, P2 recomendable, P3 oportunista; esfuerzo XS/S/M/L/XL.
