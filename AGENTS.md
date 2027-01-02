@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> Reglas comunes de la torre de control: `~/Code/AVX/AGENTS.md` (se aplican además de este archivo; ante conflicto manda la regla específica de este repo).
+
 ## Propósito del repositorio
 Sitio público estático Astro de Barrio Bisquertt; seis colecciones editoriales. Sin backend, DB, autenticación ni API propia.
 
